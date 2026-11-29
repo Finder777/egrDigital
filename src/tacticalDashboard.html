@@ -100,7 +100,7 @@
                 >
                 <a href="tacticalDashboard.html">Tactical Dashboard</a>
                 <br />
-                <hr />
+                <li><hr/></li>
                 <br />
                 <a href="tracking.html"><em>Trackers Reference Guide</em></a>
                 <a href="aboutme.html"><em>About Me</em></a>
@@ -133,13 +133,11 @@
               rights reserved]
             </h4>
             <div id="hero-section">
-              <p class="body">
+              <p>
                 Welcome to the dashboard. This is meant to help you when you are
-                outdoors and in need of basic information in case of an
-                emergency. Allow your location on your phone, get a GPS fix and
-                share it with others.
+                outdoors and in need of basic information to aid your situational awareness.  In particular you may want to use this in case of an
+                emergency. You can retrieve your GPS coords and share your location.  You must allow your location on your phone for the app to work.
               </p>
-              <h5 class="monospace">FIND | ANALYSE | INTERPRET | EXPLOIT</h5>
             </div>
           </div>
         </div>
@@ -175,10 +173,21 @@
                 SHARE LOCATION
               </button>
             </div>
-            <h6>
+            <p>
               <em>Share my location opens your messaging app with a map link.</em>
-            </h6>
+            </p>
           </div>
+
+          <div class="card text-wrapper">
+            <h3 class="dim-header">LOCALE:</h3>
+            <div id="analytics">
+              <span id="current-date"></span>
+              <span id="current-time"></span>
+              <span id="timezone"></span>
+              <span id="language"></span>
+            </div>
+          </div>
+
         </section>
 
         <section>
@@ -335,15 +344,7 @@
         </div>
 
         <section class="card-grid">
-          <div class="card text-wrapper">
-            <h3 class="dim-header">LOCALE:</h3>
-            <div id="analytics">
-              <span id="current-date"></span>
-              <span id="current-time"></span>
-              <span id="timezone"></span>
-              <span id="language"></span>
-            </div>
-          </div>
+
           <div class="card text-wrapper">
             <h3 class="dim-header">WEATHER</h3>
             <div class="telemetry-panel">
@@ -362,13 +363,13 @@
 
     <footer class="footer">
       <div class="footer-content">
-        <h2 class="tagline"><em>Veritas Tracking</em></h2>
+        <h3 class="tagline"><em>Talk Less, Track More</em></h3>
         <span class="divider">|</span>
         <p class="footer-notes">Developed by EGR Digital</p>
         <span class="divider">|</span>
         <a class="footer-notes" href="./public/dataPolicy.html">Data Policy</a>
         <span class="divider">|</span>
-        <a class="footer-notes" href="terms.html">Terms & Conditions</a>
+        <a class="footer-notes" href="terms.html">Terms &amp; Conditions</a>
       </div>
     </footer>
 
