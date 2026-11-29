@@ -805,6 +805,11 @@ tr:nth-child(even) {
     z-index: 1000000;
 }
 
+.sidebar > .three,
+.sidebar > .two {
+    opacity: 50%;
+}
+
 .cqb{
     margin-top: 20px;
     padding: 10px 10px;
