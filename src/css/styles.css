@@ -263,9 +263,9 @@ body{
 }
 
 #profile{
-    width:50%;
-    background-size: cover;
-    background-position: center;
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .orbitron-font {
