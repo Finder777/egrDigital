@@ -1076,6 +1076,10 @@ tr:nth-child(even) {
         overflow: hidden;
     }
 
+    .content {
+        padding: 10% 10%;
+    }
+
     .one, .two, .three, .four {
         padding: 10px 20px;
     }
@@ -1229,6 +1233,6 @@ tr:nth-child(even) {
     }
 
     .orbitron-font {
-        font-size: clamp(2.25rem, 6vw, 4rem);
+        font-size: clamp(2rem, 6vw, 4rem);
     }
 }
